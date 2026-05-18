@@ -50,33 +50,33 @@ Hyperspectral imaging has a wide range of applications in scientific research, i
 
 ### Remote Sensing and Land Cover Mapping
 
--Urban area classification
--Vegetation analysis
--Soil classification
--Water body detection
--Forest monitoring
+- Urban area classification
+- Vegetation analysis
+- Soil classification
+- Water body detection
+- Forest monitoring
 
 ### Agriculture
 
--Crop health monitoring
--Disease detection
--Precision farming
--Soil nutrient analysis
--Yield prediction
+- Crop health monitoring
+- Disease detection
+- Precision farming
+- Soil nutrient analysis
+- Yield prediction
 
 ### Environmental Monitoring
 
--Pollution detection
--Climate monitoring
--Disaster assessment
--Mineral exploration
+- Pollution detection
+- Climate monitoring
+- Disaster assessment
+- Mineral exploration
 
 ### Defense and Surveillance
 
--Target detection
--Military surveillance
--Camouflage detection
--Object tracking
+- Target detection
+- Military surveillance
+- Camouflage detection
+- Object tracking
 
 
 ## About HyperLab
