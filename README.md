@@ -6,9 +6,9 @@ The software provides an interactive graphical user interface (GUI) using Gradio
 training multiple deep learning models, and visualizing classification results.
 The system supports various deep learning architectures including:
 
--1D CNN
--2D CNN
--3D CNN
+- 1D CNN
+- 2D CNN
+- 3D CNN
 -RNN
 -LSTM
 -ResNet50
