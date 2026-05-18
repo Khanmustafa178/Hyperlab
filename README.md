@@ -49,12 +49,15 @@ These methods significantly improve classification accuracy and robustness compa
 Hyperspectral imaging has a wide range of applications in scientific research, industry, agriculture, defense, and environmental monitoring.
 
 ### Remote Sensing and Land Cover Mapping
+
 -Urban area classification
 -Vegetation analysis
 -Soil classification
 -Water body detection
 -Forest monitoring
+
 ### Agriculture
+
 -Crop health monitoring
 -Disease detection
 -Precision farming
@@ -62,12 +65,14 @@ Hyperspectral imaging has a wide range of applications in scientific research, i
 -Yield prediction
 
 ### Environmental Monitoring
+
 -Pollution detection
 -Climate monitoring
 -Disaster assessment
 -Mineral exploration
 
 ### Defense and Surveillance
+
 -Target detection
 -Military surveillance
 -Camouflage detection
@@ -75,6 +80,7 @@ Hyperspectral imaging has a wide range of applications in scientific research, i
 
 
 ## About HyperLab
+
 HyperLab is a deep learning-based software system developed for Hyperspectral Image (HSI) Classification.
 The software provides an interactive graphical user interface (GUI) using Gradio for loading hyperspectral datasets, applying PCA dimensionality reduction,
 training multiple deep learning models, and visualizing classification results.
