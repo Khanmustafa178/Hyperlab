@@ -1,7 +1,5 @@
 # Hyperlab : A Hyperspectral Image Classification System
-## Software Flowchart
 
-![HyperLab Flowchart](images/Hyperlab wf.png)
 ## Overview
 HyperLab is a deep learning-based software system developed for Hyperspectral Image (HSI) Classification.
 The software provides an interactive graphical user interface (GUI) using Gradio for loading hyperspectral datasets, applying PCA dimensionality reduction,
