@@ -1,6 +1,6 @@
 # Hyperlab : A Hyperspectral Image Classification System
 
-<img src="images/flowchart.png" width="900">
+<img src="images/flowchart.png" width="600">
 
 ## Overview of Hyperspectral Imaging
 
@@ -8,7 +8,7 @@ Hyperspectral Imaging (HSI) is an advanced imaging technology that captures imag
 
 Each material reflects and absorbs electromagnetic radiation differently across wavelengths, producing a unique spectral signature. These spectral signatures help in identifying and distinguishing various materials, objects, and land-cover classes with high precision.
 
-<img src="images/HSIcube.png" width="900">
+<img src="images/HSIcube.png" width="600">
 
 A hyperspectral image is generally represented as a three-dimensional data cube consisting of:
 
