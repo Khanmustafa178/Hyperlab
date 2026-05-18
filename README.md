@@ -9,17 +9,17 @@ The system supports various deep learning architectures including:
 - 1D CNN
 - 2D CNN
 - 3D CNN
--RNN
--LSTM
--ResNet50
--DenseNet121
--EfficientNetB0
--MobileNetV2
+- RNN
+- LSTM
+- ResNet50
+- DenseNet121
+- EfficientNetB0
+- MobileNetV2
 
 HyperLab is designed for researchers, students, and practitioners working in:
 
--Remote Sensing
--Hyperspectral Imaging
--Machine Learning
--Deep Learning
--Pattern Recognition
+- Remote Sensing
+- Hyperspectral Imaging
+- Machine Learning
+- Deep Learning
+- Pattern Recognition
