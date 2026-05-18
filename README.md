@@ -1,2 +1,1 @@
-# Hyperlab
-A HSI classification software
+# Hyperlab : A Hyperspectral Image Classification System
