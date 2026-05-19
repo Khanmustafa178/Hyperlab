@@ -303,7 +303,7 @@ The software accepts:
 ## Example
 
 ```text
-Indian_pines_corrected.mat
+Indian_pines.mat
 Indian_pines_gt.mat
 ```
 
@@ -491,7 +491,7 @@ Example:
 
 # Author
 
-**Mohd Mustafa Khan**
+**Mohd Mustafa Khan**, ** Brajesh Kumar**
 Department of CS&IT, M.J.P.Rohilkhand University 
 Specialization: Deep Learning, Remote Sensing and Artificial Intelligence
 
