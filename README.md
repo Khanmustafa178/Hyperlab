@@ -1,6 +1,6 @@
 # Hyperlab : A Hyperspectral Image Classification System
 
-<img src="images/flowchart.png" width="600">
+<img src="images/Flowchart.png" width="600">
 
 ## Overview of Hyperspectral Imaging
 
