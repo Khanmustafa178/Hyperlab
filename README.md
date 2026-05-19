@@ -456,7 +456,9 @@ Future versions of HyperLab may include:
 # Author
 
 **Mohd Mustafa Khan and Brajesh Kumar**
+
 Department of CS&IT, M.J.P.Rohilkhand University 
+
 Specialization: Deep Learning, Remote Sensing and Artificial Intelligence
 
 ---
