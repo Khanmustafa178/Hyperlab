@@ -492,8 +492,8 @@ Example:
 # Author
 
 **Mohd Mustafa Khan**
-M.Tech in Electronic Circuit and System Design
-Specialization: Machine Learning and Artificial Intelligence
+Department of CS&IT, M.J.P.Rohilkhand University 
+Specialization: Deep Learning, Remote Sensing and Artificial Intelligence
 
 ---
 
@@ -530,5 +530,5 @@ This work is inspired by ongoing research in:
 
 For queries, suggestions, or collaboration:
 
-* Email: [your_email@example.com](mailto:your_email@example.com)
+* Email: [your_email@example.com](mailto:mustafamohd178.com)
 * GitHub: your_github_profile
