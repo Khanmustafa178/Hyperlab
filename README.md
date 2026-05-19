@@ -530,5 +530,5 @@ This work is inspired by ongoing research in:
 
 For queries, suggestions, or collaboration:
 
-* Email: [your_email@example.com](mailto:mustafamohd178.com)
+* Email: [mustafamohd178.com](mailto:mustafamohd178.com)[bkumar@mjpru.ac.in](mailto:bkumar@mjpru.ac.in)
 * GitHub: your_github_profile
