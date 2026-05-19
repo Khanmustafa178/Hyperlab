@@ -453,58 +453,15 @@ Future versions of HyperLab may include:
 
 ---
 
-# Repository Structure
-
-```text
-HyperLab/
-│
-├── app.py
-├── README.md
-├── requirements.txt
-├── datasets/
-├── screenshots/
-├── outputs/
-├── images/
-└── models/
-```
-
----
-
-# Screenshots
-
-You can add screenshots here:
-
-```text
-screenshots/homepage.png
-screenshots/results.png
-```
-
-Example:
-
-```markdown
-![Homepage](screenshots/homepage.png)
-
-![Results](screenshots/results.png)
-```
-
----
-
 # Author
 
-**Mohd Mustafa Khan**, ** Brajesh Kumar**
+**Mohd Mustafa Khan and Brajesh Kumar**
 Department of CS&IT, M.J.P.Rohilkhand University 
 Specialization: Deep Learning, Remote Sensing and Artificial Intelligence
 
 ---
 
 # Citation
-
-If you use this software in your research, please cite:
-
-```text
-HyperLab: A Hyperspectral Image Classification System
-Developed by Mohd Mustafa Khan
-```
 
 ---
 
