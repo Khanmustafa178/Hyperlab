@@ -1,5 +1,9 @@
 # HyperLab: A Hyperspectral Image Classification System
 
+<p align="center">
+  <img src="images/Flowchart.png" width="600">
+</p>
+
 <img src="images/Flowchart.png" width="600">
 
 ## Overview
