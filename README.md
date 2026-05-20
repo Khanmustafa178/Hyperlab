@@ -4,8 +4,6 @@
   <img src="images/Flowchart.png" width="600">
 </p>
 
-<img src="images/Flowchart.png" width="600">
-
 ## Overview
 
 **HyperLab** is a deep learning-based software system developed for **Hyperspectral Image (HSI) Classification**. The software provides an interactive and user-friendly graphical user interface (GUI) using **Gradio** for loading hyperspectral datasets, applying dimensionality reduction, training multiple deep learning models, and visualizing classification results.
@@ -22,7 +20,9 @@ Hyperspectral Imaging (HSI) is an advanced imaging technology that captures info
 
 Unlike conventional RGB images that contain only three color channels (Red, Green, Blue), hyperspectral images contain detailed spectral information for each pixel in the image. This rich spectral information enables accurate identification and classification of materials present in the scene.
 
-<img src="images/HSIcube.png" width="600">
+<p align="center">
+  <img src="images/HSIcube.png" width="600">
+</p>
 
 A hyperspectral image is generally represented as a **three-dimensional data cube** consisting of:
 
