@@ -492,6 +492,7 @@ This work is inspired by ongoing research in:
 # Contact
 
 For queries, suggestions, or collaboration:
+* **Email:** [mustafamohd178@gmail.com](mailto:mustafamohd178@gmail.com) | [bkumar@mjpru.ac.in](mailto:bkumar@mjpru.ac.in)
 
-* Email: [mustafamohd178.com](mailto:mustafamohd178.com)[bkumar@mjpru.ac.in](mailto:bkumar@mjpru.ac.in)
-* GitHub: your_github_profile
+
+
