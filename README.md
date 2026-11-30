@@ -337,12 +337,16 @@ Users can:
 * Reduce spectral redundancy
 
 ---
+## 3. Model Selection
 
-## 3. Model Training
+Users can select the model to be trained from the given options:
+
+* Model selection
+---
+## 4. Model Training
 
 Users can configure training parameters including:
 
-* Model selection
 * Epochs
 * Batch size
 * Optimizer
@@ -351,7 +355,7 @@ Users can configure training parameters including:
 
 ---
 
-## 4. Results
+## 5. Results
 
 The results tab displays:
 
@@ -464,10 +468,6 @@ Future versions of HyperLab may include:
 Department of CS&IT, M.J.P.Rohilkhand University 
 
 Specialization: Deep Learning, Remote Sensing and Artificial Intelligence
-
----
-
-# Citation
 
 ---
 
